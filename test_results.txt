@@ -1,0 +1,43 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator.RAJESH\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Administrator.RAJESH\Desktop\22\New folder (8)\medvista-ai
+plugins: anyio-4.12.1
+collecting ... collected 20 items
+
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_rgb PASSED [  5%]
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_grayscale PASSED [ 10%]
+tests/test_pipeline.py::TestImagePreprocessor::test_modality_detection_grayscale PASSED [ 15%]
+tests/test_pipeline.py::TestImagePreprocessor::test_modality_detection_skin PASSED [ 20%]
+tests/test_pipeline.py::TestImagePreprocessor::test_image_stats PASSED   [ 25%]
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_rgba PASSED [ 30%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_basic_report PASSED [ 35%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_with_medgemma PASSED [ 40%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_with_foundation PASSED [ 45%]
+tests/test_pipeline.py::TestReportGenerator::test_summary_generation PASSED [ 50%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_with_all_inputs PASSED [ 55%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_demo_mode PASSED [ 60%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_no_inputs FAILED [ 65%]
+tests/test_pipeline.py::TestConfidenceEngine::test_format_badge PASSED   [ 70%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_valid_image PASSED [ 75%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_missing_file PASSED [ 80%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_unsupported_format PASSED [ 85%]
+tests/test_pipeline.py::TestPrivacyGuard::test_scrub_metadata PASSED     [ 90%]
+tests/test_pipeline.py::TestPrivacyGuard::test_privacy_report PASSED     [ 95%]
+tests/test_pipeline.py::TestPrivacyGuard::test_file_hash PASSED          [100%]
+
+================================== FAILURES ===================================
+_________________ TestConfidenceEngine.test_assess_no_inputs __________________
+
+self = <tests.test_pipeline.TestConfidenceEngine object at 0x000001C4C17FDDF0>
+
+    def test_assess_no_inputs(self):
+        result = ConfidenceEngine.assess()
+>       assert result.overall_score == 0.0
+E       AssertionError: assert 0.5 == 0.0
+E        +  where 0.5 = ConfidenceResult(overall_score=0.5, level='MODERATE', color='#F59E0B', emoji='\U0001f7e1', explanation='Analysis has moderate confidence. Results are suggestive but should be verified.', factors=['\U0001f4cb No clinical context \u2014 accuracy may be limited']).overall_score
+
+tests\test_pipeline.py:175: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_pipeline.py::TestConfidenceEngine::test_assess_no_inputs - ...
+======================== 1 failed, 19 passed in 2.32s =========================

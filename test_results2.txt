@@ -1,0 +1,629 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Administrator.RAJESH\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Administrator.RAJESH\Desktop\22\New folder (8)\medvista-ai
+plugins: anyio-4.12.1
+python : Windows 
+fatal exception: 
+code 0xc0000139
+At line:1 char:85
++ ... r 
+(8)\medvista-ai"; 
+python -m pytest 
+tests/ -v --tb=long 
+2>&1 | Out-F ...
++                    
+     ~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Windows   
+  fatal exception    
+: code 0xc000013    
+9:String) [], Re    
+moteException
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+
+Current thread 
+0x0000596c (most 
+recent call first):
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\ct
+ypes\__init__.py", 
+line 379 in __init__
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\torch\_op
+s.py", line 1442 in 
+load_library
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\torchvisi
+on\extension.py", 
+line 34 in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\torchvisi
+on\__init__.py", 
+line 9 in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1310 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\image_utils.py", 
+line 53 in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\image_processing_
+base.py", line 25 in 
+<module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\image_processing_
+utils.py", line 20 
+in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\models\auto\proce
+ssing_auto.py", line 
+25 in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1387 in 
+_gcd_import
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\im
+portlib\__init__.py",
+ line 90 in 
+import_module
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\utils\import_util
+s.py", line 2286 in 
+_get_module
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\transform
+ers\utils\import_util
+s.py", line 2098 in 
+__getattr__
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1412 in 
+_handle_fromlist
+  File "C:\Users\Admi
+nistrator.RAJESH\Desk
+top\22\New folder (8)
+\medvista-ai\models\m
+edgemma_engine.py", 
+line 27 in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\Desk
+top\22\New folder (8)
+\medvista-ai\models\_
+_init__.py", line 2 
+in <module>
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap_exter
+nal>", line 995 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "<frozen impor
+tlib._bootstrap>", 
+line 488 in _call_wit
+h_frames_removed
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1310 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "C:\Users\Admi
+nistrator.RAJESH\Desk
+top\22\New folder (8)
+\medvista-ai\tests\te
+st_models.py", line 
+19 in <module>
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\a
+ssertion\rewrite.py",
+ line 197 in 
+exec_module
+  File "<frozen impor
+tlib._bootstrap>", 
+line 935 in 
+_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1331 in _find_an
+d_load_unlocked
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1360 in 
+_find_and_load
+  File "<frozen impor
+tlib._bootstrap>", 
+line 1387 in 
+_gcd_import
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\im
+portlib\__init__.py",
+ line 90 in 
+import_module
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+athlib.py", line 587 
+in import_path
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+ython.py", line 507 
+in importtestmodule
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+ython.py", line 560 
+in _getobj
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+ython.py", line 289 
+in obj
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+ython.py", line 576 
+in _register_setup_mo
+dule_fixture
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\p
+ython.py", line 563 
+in collect
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\r
+unner.py", line 398 
+in collect
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\r
+unner.py", line 353 
+in from_call
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\r
+unner.py", line 400 
+in pytest_make_collec
+t_report
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_c
+allers.py", line 121 
+in _multicall
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_m
+anager.py", line 120 
+in _hookexec
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_h
+ooks.py", line 512 
+in __call__
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\r
+unner.py", line 576 
+in collect_one_node
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 883 in 
+_collect_one_node
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 1020 
+in genitems
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 1023 
+in genitems
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 857 in 
+perform_collect
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 382 in 
+pytest_collection
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_c
+allers.py", line 121 
+in _multicall
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_m
+anager.py", line 120 
+in _hookexec
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_h
+ooks.py", line 512 
+in __call__
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 371 in 
+_main
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 318 in 
+wrap_session
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\m
+ain.py", line 365 in 
+pytest_cmdline_main
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_c
+allers.py", line 121 
+in _multicall
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_m
+anager.py", line 120 
+in _hookexec
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pluggy\_h
+ooks.py", line 512 
+in __call__
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\c
+onfig\__init__.py", 
+line 199 in main
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\_pytest\c
+onfig\__init__.py", 
+line 223 in 
+console_main
+  File "C:\Users\Admi
+nistrator.RAJESH\AppD
+ata\Local\Programs\Py
+thon\Python312\Lib\si
+te-packages\pytest\__
+main__.py", line 9 
+in <module>
+  File "<frozen 
+runpy>", line 88 in 
+_run_code
+  File "<frozen 
+runpy>", line 198 in 
+_run_module_as_main
+collecting ... collected 38 items
+
+tests/test_models.py::TestConfiguration::test_medgemma_config PASSED     [  2%]
+tests/test_models.py::TestConfiguration::test_foundation_configs PASSED  [  5%]
+tests/test_models.py::TestConfiguration::test_safety_config PASSED       [  7%]
+tests/test_models.py::TestConfiguration::test_device_detection PASSED    [ 10%]
+tests/test_models.py::TestConfiguration::test_app_config PASSED          [ 13%]
+tests/test_models.py::TestModelInitialization::test_medgemma_init PASSED [ 15%]
+tests/test_models.py::TestModelInitialization::test_medgemma_model_info PASSED [ 18%]
+tests/test_models.py::TestModelInitialization::test_medgemma_demo_response PASSED [ 21%]
+tests/test_models.py::TestModelInitialization::test_medgemma_clear_history PASSED [ 23%]
+tests/test_models.py::TestModelInitialization::test_derm_analyzer_init PASSED [ 26%]
+tests/test_models.py::TestModelInitialization::test_derm_demo_analysis PASSED [ 28%]
+tests/test_models.py::TestModelInitialization::test_derm_format_results PASSED [ 31%]
+tests/test_models.py::TestModelInitialization::test_cxr_analyzer_init PASSED [ 34%]
+tests/test_models.py::TestModelInitialization::test_cxr_demo_analysis PASSED [ 36%]
+tests/test_models.py::TestModelInitialization::test_cxr_quality_assessment PASSED [ 39%]
+tests/test_models.py::TestModelInitialization::test_path_analyzer_init PASSED [ 42%]
+tests/test_models.py::TestModelInitialization::test_path_demo_analysis PASSED [ 44%]
+tests/test_models.py::TestModelInitialization::test_path_stain_detection PASSED [ 47%]
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_rgb PASSED [ 50%]
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_grayscale PASSED [ 52%]
+tests/test_pipeline.py::TestImagePreprocessor::test_modality_detection_grayscale PASSED [ 55%]
+tests/test_pipeline.py::TestImagePreprocessor::test_modality_detection_skin PASSED [ 57%]
+tests/test_pipeline.py::TestImagePreprocessor::test_image_stats PASSED   [ 60%]
+tests/test_pipeline.py::TestImagePreprocessor::test_preprocess_rgba PASSED [ 63%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_basic_report PASSED [ 65%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_with_medgemma PASSED [ 68%]
+tests/test_pipeline.py::TestReportGenerator::test_generate_with_foundation PASSED [ 71%]
+tests/test_pipeline.py::TestReportGenerator::test_summary_generation PASSED [ 73%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_with_all_inputs PASSED [ 76%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_demo_mode PASSED [ 78%]
+tests/test_pipeline.py::TestConfidenceEngine::test_assess_no_inputs PASSED [ 81%]
+tests/test_pipeline.py::TestConfidenceEngine::test_format_badge PASSED   [ 84%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_valid_image PASSED [ 86%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_missing_file PASSED [ 89%]
+tests/test_pipeline.py::TestPrivacyGuard::test_validate_unsupported_format PASSED [ 92%]
+tests/test_pipeline.py::TestPrivacyGuard::test_scrub_metadata PASSED     [ 94%]
+tests/test_pipeline.py::TestPrivacyGuard::test_privacy_report PASSED     [ 97%]
+tests/test_pipeline.py::TestPrivacyGuard::test_file_hash PASSED          [100%]
+
+============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 38 passed, 2 warnings in 13.07s =======================
+sys:1: 
+DeprecationWarning: 
+builtin type 
+swigvarlink has no 
+__module__ attribute

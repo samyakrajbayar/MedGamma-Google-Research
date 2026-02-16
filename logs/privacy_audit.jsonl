@@ -1,0 +1,12 @@
+{"timestamp": "2026-02-16T22:52:15.492715", "event": "file_validated", "details": {"file": "test.png", "size_mb": 0.0, "format": ".png"}}
+{"timestamp": "2026-02-16T22:52:15.512565", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "256x256"}}
+{"timestamp": "2026-02-16T22:52:28.573068", "event": "file_validated", "details": {"file": "test.png", "size_mb": 0.0, "format": ".png"}}
+{"timestamp": "2026-02-16T22:52:28.592271", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "256x256"}}
+{"timestamp": "2026-02-16T22:53:02.191186", "event": "file_validated", "details": {"file": "test.png", "size_mb": 0.0, "format": ".png"}}
+{"timestamp": "2026-02-16T22:53:02.209856", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "256x256"}}
+{"timestamp": "2026-02-16T22:53:51.928708", "event": "file_validated", "details": {"file": "test.png", "size_mb": 0.0, "format": ".png"}}
+{"timestamp": "2026-02-16T22:53:51.947199", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "256x256"}}
+{"timestamp": "2026-02-16T23:12:00.057589", "event": "file_validated", "details": {"file": "test.png", "size_mb": 0.0, "format": ".png"}}
+{"timestamp": "2026-02-16T23:12:00.087262", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "256x256"}}
+{"timestamp": "2026-02-16T23:20:09.117782", "event": "file_validated", "details": {"file": "sample_chest_xray.png", "size_mb": 0.13, "format": ".png"}}
+{"timestamp": "2026-02-16T23:20:09.170454", "event": "metadata_scrubbed", "details": {"original_mode": "RGB", "size": "512x512"}}
